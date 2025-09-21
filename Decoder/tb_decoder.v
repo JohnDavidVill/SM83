@@ -14,7 +14,15 @@ wire read_mem,
 wire write_mem
 
 decoder dut(
-
+    .opcode(opcode)
+    .alu_op(alu_op),
+    .dest_reg(dest_reg),
+    .src_reg(src_reg),
+    .use_imm8(use_imm8),
+    .use_imm16(use_imm16),
+    .jmp_en(jmp_en),
+    .read_mem(read_mem),
+    .write_mem(write_mem)
 );
 
 endmodule
