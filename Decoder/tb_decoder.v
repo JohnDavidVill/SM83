@@ -3,6 +3,7 @@
 
 module tb_decoder;
 
+// Specify Regs and Wires
 reg opcode;
 wire [3:0] alu_op,
 wire [2:0] dest_reg,
@@ -13,6 +14,7 @@ wire jmp_en,
 wire read_mem,
 wire write_mem
 
+// DUT
 decoder dut(
     .opcode(opcode)
     .alu_op(alu_op),
@@ -24,5 +26,12 @@ decoder dut(
     .read_mem(read_mem),
     .write_mem(write_mem)
 );
+
+initial begin
+    $dumpfile("tb_decoder.vcd")
+    $dumpvars(0, tb_decoder)
+end
+
+
 
 endmodule
