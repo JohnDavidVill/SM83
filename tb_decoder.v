@@ -95,7 +95,7 @@ begin
         e_write_mem
     );
 
-    
+end  
 
 endtask
 
