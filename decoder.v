@@ -73,72 +73,72 @@
 `define ADD_A_C 16'h81
 `define ADD_A_D 16'h82
 `define ADD_A_E 16'h83
-`define 16'h84
-`define 16'h85
-`define 16'h86
-`define 16'h87
-`define 16'h88
-`define 16'h89
-`define 16'h8A
-`define 16'h8B
-`define 16'h8C
-`define 16'h8D
-`define 16'h8E
-`define 16'h8F
+`define ADD_A_H 16'h84
+`define ADD_A_L 16'h85
+`define ADD_A_HL 16'h86
+`define ADD_A_A 16'h87
+`define ADC_A_B 16'h88
+`define ADC_A_C 16'h89
+`define ADC_A_D 16'h8A
+`define ADC_A_E 16'h8B
+`define ADC_A_H 16'h8C
+`define ADC_A_L 16'h8D
+`define ADC_A_HL 16'h8E
+`define ADC_A_A 16'h8F
 
 // 0x9x
-`define 16'h90
-`define 16'h91
-`define 16'h92
-`define 16'h93
-`define 16'h94
-`define 16'h95
-`define 16'h96
-`define 16'h97
-`define 16'h98
-`define 16'h99
-`define 16'h9A
-`define 16'h9B
-`define 16'h9C
-`define 16'h9D
-`define 16'h9E
-`define 16'h9F
+`define SUB_B 16'h90
+`define SUB_C 16'h91
+`define SUB_D 16'h92
+`define SUB_E 16'h93
+`define SUB_H 16'h94
+`define SUB_L 16'h95
+`define SUB_HL 16'h96
+`define SUB_A 16'h97
+`define SBC_A_B 16'h98
+`define SBC_A_C 16'h99
+`define SBC_A_D 16'h9A
+`define SBC_A_E 16'h9B
+`define SBC_A_H 16'h9C
+`define SBC_A_L 16'h9D
+`define SBC_A_HL 16'h9E
+`define SBC_A_A 16'h9F
 
 // 0xAx
-`define 16'hA0
-`define 16'hA1
-`define 16'hA2
-`define 16'hA3
-`define 16'hA4
-`define 16'hA5
-`define 16'hA6
-`define 16'hA7
-`define 16'hA8
-`define 16'hA9
-`define 16'hAA
-`define 16'hAB
-`define 16'hAC
-`define 16'hAD
-`define 16'hAE
-`define 16'hAF
+`define AND_B 16'hA0
+`define AND_C 16'hA1
+`define AND_D 16'hA2
+`define AND_E 16'hA3
+`define AND_H 16'hA4
+`define AND_L 16'hA5
+`define AND_HL 16'hA6
+`define AND_A 16'hA7
+`define XOR_B 16'hA8
+`define XOR_C 16'hA9
+`define XOR_D 16'hAA
+`define XOR_E 16'hAB
+`define XOR_H 16'hAC
+`define XOR_L 16'hAD
+`define XOR_HL 16'hAE
+`define XOR_A 16'hAF
 
 // 0xBx
-`define 16'hB0
-`define 16'hB1
-`define 16'hB2
-`define 16'hB3
-`define 16'hB4
-`define 16'hB5
-`define 16'hB6
-`define 16'hB7
-`define 16'hB8
-`define 16'hB9
-`define 16'hBA
-`define 16'hBB
-`define 16'hBC
-`define 16'hBD
-`define 16'hBE
-`define 16'hBF
+`define OR_B 16'hB0
+`define OR_C 16'hB1
+`define OR_D 16'hB2
+`define OR_E 16'hB3
+`define OR_H 16'hB4
+`define OR_L 16'hB5
+`define OR_HL 16'hB6
+`define OR_A 16'hB7
+`define CP_B 16'hB8
+`define CP_C 16'hB9
+`define CP_D 16'hBA
+`define CP_E 16'hBB
+`define CP_H 16'hBC
+`define CP_L 16'hBD
+`define CP_HL 16'hBE
+`define CP_A 16'hBF
 
 // 0xCx
 
